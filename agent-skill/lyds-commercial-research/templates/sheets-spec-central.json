@@ -1,0 +1,607 @@
+{
+  "schema": "lyds-sheets-template-spec",
+  "schema_version": "1.0",
+  "kind": "central",
+  "defaults": {
+    "title": "Template Central de Leads",
+    "annual_title_pattern": "Central de Leads - {year}",
+    "locale": "pt_BR",
+    "timeZone": "America/Sao_Paulo",
+    "autoRecalc": "ON_CHANGE"
+  },
+  "months": [
+    "Janeiro",
+    "Fevereiro",
+    "Março",
+    "Abril",
+    "Maio",
+    "Junho",
+    "Julho",
+    "Agosto",
+    "Setembro",
+    "Outubro",
+    "Novembro",
+    "Dezembro"
+  ],
+  "monthly_sheet_template": {
+    "gridProperties": {
+      "rowCount": 1000,
+      "columnCount": 26,
+      "frozenRowCount": 1
+    },
+    "headerRowHeight": 26,
+    "bodyRowHeight": 26,
+    "columnWidths": [
+      {
+        "columnIndex": 0,
+        "pixelSize": 54
+      },
+      {
+        "columnIndex": 1,
+        "pixelSize": 106
+      },
+      {
+        "columnIndex": 2,
+        "pixelSize": 229
+      },
+      {
+        "columnIndex": 3,
+        "pixelSize": 72
+      },
+      {
+        "columnIndex": 4,
+        "pixelSize": 170
+      },
+      {
+        "columnIndex": 5,
+        "pixelSize": 150
+      }
+    ],
+    "headers": [
+      {
+        "columnIndex": 0,
+        "value": "",
+        "format": {
+          "backgroundColor": {
+            "red": 0.29803923,
+            "green": 0.06666667,
+            "blue": 0.1882353
+          },
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            },
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            }
+          }
+        }
+      },
+      {
+        "columnIndex": 1,
+        "value": "ID",
+        "format": {
+          "backgroundColor": {
+            "red": 0.29803923,
+            "green": 0.06666667,
+            "blue": 0.1882353
+          },
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            },
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            }
+          }
+        }
+      },
+      {
+        "columnIndex": 2,
+        "value": "Lista",
+        "format": {
+          "backgroundColor": {
+            "red": 0.29803923,
+            "green": 0.06666667,
+            "blue": 0.1882353
+          },
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            },
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            }
+          }
+        }
+      },
+      {
+        "columnIndex": 3,
+        "value": "Leads",
+        "format": {
+          "backgroundColor": {
+            "red": 0.29803923,
+            "green": 0.06666667,
+            "blue": 0.1882353
+          },
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            },
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            }
+          }
+        }
+      },
+      {
+        "columnIndex": 4,
+        "value": "Modalidade",
+        "format": {
+          "backgroundColor": {
+            "red": 0.29803923,
+            "green": 0.06666667,
+            "blue": 0.1882353
+          },
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            },
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            }
+          }
+        }
+      },
+      {
+        "columnIndex": 5,
+        "value": "Status",
+        "format": {
+          "backgroundColor": {
+            "red": 0.29803923,
+            "green": 0.06666667,
+            "blue": 0.1882353
+          },
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP",
+          "textFormat": {
+            "foregroundColor": {
+              "red": 1,
+              "green": 1,
+              "blue": 1
+            },
+            "bold": true,
+            "foregroundColorStyle": {
+              "rgbColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              }
+            }
+          },
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            }
+          }
+        }
+      }
+    ],
+    "bodyColumnFormats": [
+      {
+        "columnIndex": 0,
+        "format": {
+          "backgroundColor": {
+            "red": 0.91764706,
+            "green": 0.81960785,
+            "blue": 0.8627451
+          },
+          "wrapStrategy": "CLIP",
+          "backgroundColorStyle": {
+            "rgbColor": {
+              "red": 0.91764706,
+              "green": 0.81960785,
+              "blue": 0.8627451
+            }
+          }
+        }
+      },
+      {
+        "columnIndex": 1,
+        "format": {
+          "wrapStrategy": "CLIP"
+        }
+      },
+      {
+        "columnIndex": 2,
+        "format": {
+          "wrapStrategy": "CLIP"
+        }
+      },
+      {
+        "columnIndex": 3,
+        "format": {
+          "horizontalAlignment": "CENTER",
+          "wrapStrategy": "CLIP"
+        }
+      },
+      {
+        "columnIndex": 4,
+        "format": {
+          "wrapStrategy": "CLIP"
+        }
+      },
+      {
+        "columnIndex": 5,
+        "format": {
+          "horizontalAlignment": "CENTER",
+          "verticalAlignment": "MIDDLE",
+          "wrapStrategy": "CLIP"
+        }
+      }
+    ],
+    "checkboxColumn": {
+      "columnIndex": 0,
+      "startRowIndex": 1,
+      "endRowIndex": 1000,
+      "defaultValue": false,
+      "strict": true
+    },
+    "dataValidations": [
+      {
+        "columnIndex": 4,
+        "startRowIndex": 1,
+        "endRowIndex": 1000,
+        "rule": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Pré-qualificação",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.7490196,
+                      "green": 0.88235295,
+                      "blue": 0.9647059
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.039215688,
+                      "green": 0.3254902,
+                      "blue": 0.65882355
+                    }
+                  }
+                }
+              },
+              {
+                "userEnteredValue": "Enriquecimento",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.9019608,
+                      "green": 0.8117647,
+                      "blue": 0.9490196
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.3529412,
+                      "green": 0.19607843,
+                      "blue": 0.5254902
+                    }
+                  }
+                }
+              },
+              {
+                "userEnteredValue": "Pesquisa Completa",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.039215688,
+                      "green": 0.3254902,
+                      "blue": 0.65882355
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.7490196,
+                      "green": 0.8784314,
+                      "blue": 0.9647059
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true,
+          "customUiMode": "ARROW"
+        }
+      },
+      {
+        "columnIndex": 5,
+        "startRowIndex": 1,
+        "endRowIndex": 1000,
+        "rule": {
+          "condition": {
+            "type": "ONE_OF_LIST",
+            "values": [
+              {
+                "userEnteredValue": "Em revisão",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 1,
+                      "green": 0.8980392,
+                      "blue": 0.627451
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.2784314,
+                      "green": 0.21960784,
+                      "blue": 0.12941177
+                    }
+                  }
+                }
+              },
+              {
+                "userEnteredValue": "Em andamento",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 1,
+                      "green": 0.78431374,
+                      "blue": 0.6666667
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.45882353,
+                      "green": 0.21960784
+                    }
+                  }
+                }
+              },
+              {
+                "userEnteredValue": "Qualificada",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.83137256,
+                      "green": 0.92941177,
+                      "blue": 0.7372549
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.06666667,
+                      "green": 0.4509804,
+                      "blue": 0.29411766
+                    }
+                  }
+                }
+              },
+              {
+                "userEnteredValue": "Enriquecida",
+                "dropdownStyle": {
+                  "backgroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.06666667,
+                      "green": 0.4509804,
+                      "blue": 0.29411766
+                    }
+                  },
+                  "foregroundColorStyle": {
+                    "rgbColor": {
+                      "red": 0.83137256,
+                      "green": 0.92941177,
+                      "blue": 0.7372549
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "strict": true,
+          "showCustomUi": true,
+          "customUiMode": "ARROW"
+        }
+      }
+    ],
+    "conditionalFormats": [
+      {
+        "range": {
+          "startRowIndex": 1,
+          "endRowIndex": 1000,
+          "startColumnIndex": 4,
+          "endColumnIndex": 5
+        },
+        "booleanRule": {
+          "condition": {
+            "type": "TEXT_EQ",
+            "values": [
+              {
+                "userEnteredValue": "Pesquisa Completa"
+              }
+            ]
+          },
+          "format": {
+            "backgroundColor": {
+              "red": 0.827451,
+              "green": 0.9254902,
+              "blue": 0.73333335
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.827451,
+                "green": 0.9254902,
+                "blue": 0.73333335
+              }
+            }
+          }
+        }
+      },
+      {
+        "range": {
+          "startRowIndex": 1,
+          "endRowIndex": 1000,
+          "startColumnIndex": 4,
+          "endColumnIndex": 5
+        },
+        "booleanRule": {
+          "condition": {
+            "type": "TEXT_EQ",
+            "values": [
+              {
+                "userEnteredValue": "Enriquecimento"
+              }
+            ]
+          },
+          "format": {
+            "backgroundColor": {
+              "red": 0.9019608,
+              "green": 0.8117647,
+              "blue": 0.94509804
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.9019608,
+                "green": 0.8117647,
+                "blue": 0.94509804
+              }
+            }
+          }
+        }
+      },
+      {
+        "range": {
+          "startRowIndex": 1,
+          "endRowIndex": 1000,
+          "startColumnIndex": 4,
+          "endColumnIndex": 5
+        },
+        "booleanRule": {
+          "condition": {
+            "type": "TEXT_EQ",
+            "values": [
+              {
+                "userEnteredValue": "Pré-qualificação"
+              }
+            ]
+          },
+          "format": {
+            "backgroundColor": {
+              "red": 0.74509805,
+              "green": 0.88235295,
+              "blue": 0.9647059
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.74509805,
+                "green": 0.88235295,
+                "blue": 0.9647059
+              }
+            }
+          }
+        }
+      }
+    ],
+    "basicFilter": {
+      "startRowIndex": 0,
+      "endRowIndex": 1000,
+      "startColumnIndex": 0,
+      "endColumnIndex": 26
+    }
+  }
+}

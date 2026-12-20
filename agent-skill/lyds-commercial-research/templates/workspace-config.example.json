@@ -1,0 +1,36 @@
+{
+  "schema": "lyds-google-workspace-config",
+  "schema_version": "1.0",
+  "storage_scope": "private_local_only",
+  "drive": {
+    "root_folder_id": null,
+    "root_folder_name": "Leads",
+    "templates_folder_id": null,
+    "central_root_folder_id": null,
+    "years": {}
+  },
+  "templates": {
+    "central_spreadsheet_id": null,
+    "lista_individual_spreadsheet_id": null
+  },
+  "lists": [],
+  "conventions": {
+    "annual_central_title_pattern": "Central de Leads - {year}",
+    "individual_list_title_pattern": "Lista {theme} / {month_num:02d}-{year}",
+    "months": [
+      "Janeiro",
+      "Fevereiro",
+      "Março",
+      "Abril",
+      "Maio",
+      "Junho",
+      "Julho",
+      "Agosto",
+      "Setembro",
+      "Outubro",
+      "Novembro",
+      "Dezembro"
+    ],
+    "extend_rows_policy": "Use lyds-templates --target extend-central or extend-lista before appending rows beyond the current grid capacity."
+  }
+}

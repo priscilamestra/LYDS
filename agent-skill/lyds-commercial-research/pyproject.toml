@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lyds-commercial-research"
+version = "0.1.0"
+description = "Local evidence-preserving B2B research export for the LYDS Agent Skill"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1,<4"]
+
+license = {text = "PolyForm Noncommercial License 1.0.0"}
+
+[project.scripts]
+lyds-integrated = "lyds_integrated:main"
+lyds-b2b = "lyds_b2b:main"
+lyds-commercial = "lyds_commercial_view:main"
+lyds = "lyds:main"
+lyds-fetch = "lyds_fetch:main"
+lyds-templates = "lyds_sheets_templates:main"
+lyds-workspace = "lyds_workspace_config:main"
+
+[tool.setuptools]
+package-dir = {"" = "scripts"}
+py-modules = ["lyds_integrated", "lyds_b2b", "b2b_local", "lyds_commercial_view", "lyds", "lyds_fetch", "lyds_sheets_templates", "lyds_workspace_config"]
+
+[tool.setuptools.data-files]
+"templates" = ["templates/template-oficial-portatil.xlsx", "templates/central-de-leads.xlsx", "templates/lista-individual.xlsx", "templates/header-map-enriquecimento.json", "templates/header-map-pesquisa-completa.json", "templates/sheets-spec-central.json", "templates/sheets-spec-lista.json", "templates/workspace-config.example.json", "templates/README.md"]

@@ -1,0 +1,16 @@
+{
+  "name": "lyds-commercial-research",
+  "version": "0.1.0",
+  "description": "Pesquisa comercial B2B com evidências: pré-qualificação, enriquecimento e pesquisa completa com entrega em Google Sheets, XLSX e CSV. License: PolyForm Noncommercial 1.0.0.",
+  "author": {
+    "name": "LYDS"
+  },
+  "keywords": [
+    "b2b",
+    "pre-qualificacao",
+    "pesquisa-completa",
+    "pesquisa-comercial",
+    "enriquecimento",
+    "google-sheets"
+  ]
+}

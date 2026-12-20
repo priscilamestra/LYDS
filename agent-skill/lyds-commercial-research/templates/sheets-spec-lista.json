@@ -1,0 +1,1784 @@
+{
+  "schema": "lyds-sheets-template-spec",
+  "schema_version": "1.0",
+  "kind": "lista",
+  "defaults": {
+    "title": "Template Lista Individual",
+    "locale": "pt_BR",
+    "timeZone": "America/Sao_Paulo",
+    "autoRecalc": "ON_CHANGE"
+  },
+  "sheets": [
+    {
+      "title": "Leads",
+      "hidden": false,
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 26,
+        "frozenRowCount": 1
+      },
+      "headerRowHeight": 26,
+      "bodyRowHeight": 26,
+      "columnWidths": [
+        {
+          "columnIndex": 0,
+          "pixelSize": 85
+        },
+        {
+          "columnIndex": 1,
+          "pixelSize": 230
+        },
+        {
+          "columnIndex": 2,
+          "pixelSize": 300
+        },
+        {
+          "columnIndex": 3,
+          "pixelSize": 158
+        },
+        {
+          "columnIndex": 4,
+          "pixelSize": 128
+        },
+        {
+          "columnIndex": 5,
+          "pixelSize": 108
+        },
+        {
+          "columnIndex": 6,
+          "pixelSize": 112
+        },
+        {
+          "columnIndex": 7,
+          "pixelSize": 180
+        },
+        {
+          "columnIndex": 8,
+          "pixelSize": 300
+        },
+        {
+          "columnIndex": 9,
+          "pixelSize": 300
+        },
+        {
+          "columnIndex": 10,
+          "pixelSize": 300
+        },
+        {
+          "columnIndex": 11,
+          "pixelSize": 276
+        },
+        {
+          "columnIndex": 12,
+          "pixelSize": 133
+        },
+        {
+          "columnIndex": 13,
+          "pixelSize": 235
+        },
+        {
+          "columnIndex": 14,
+          "pixelSize": 234
+        },
+        {
+          "columnIndex": 15,
+          "pixelSize": 180
+        },
+        {
+          "columnIndex": 16,
+          "pixelSize": 180
+        },
+        {
+          "columnIndex": 17,
+          "pixelSize": 200
+        },
+        {
+          "columnIndex": 18,
+          "pixelSize": 195
+        },
+        {
+          "columnIndex": 19,
+          "pixelSize": 204
+        },
+        {
+          "columnIndex": 20,
+          "pixelSize": 180
+        },
+        {
+          "columnIndex": 21,
+          "pixelSize": 180
+        },
+        {
+          "columnIndex": 22,
+          "pixelSize": 180
+        },
+        {
+          "columnIndex": 23,
+          "pixelSize": 174
+        },
+        {
+          "columnIndex": 24,
+          "pixelSize": 300
+        },
+        {
+          "columnIndex": 25,
+          "pixelSize": 300
+        }
+      ],
+      "headers": [
+        {
+          "columnIndex": 0,
+          "value": "",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 1,
+          "value": "Empresa",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 2,
+          "value": "Endereço",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 3,
+          "value": "Segmento",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 4,
+          "value": "CNPJ",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 5,
+          "value": "Telefone",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 6,
+          "value": "WhatsApp",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 7,
+          "value": "E-mail",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 8,
+          "value": "Site",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 9,
+          "value": "LinkedIn",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 10,
+          "value": "Instagram",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 11,
+          "value": "Outras redes sociais",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 12,
+          "value": "Status",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 13,
+          "value": "Oportunidade",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 14,
+          "value": "Abordagem",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 15,
+          "value": "Decisor 1",
+          "format": {
+            "backgroundColor": {
+              "red": 0.42745098,
+              "green": 0.61960787,
+              "blue": 0.92156863
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.42745098,
+                "green": 0.61960787,
+                "blue": 0.92156863
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 16,
+          "value": "Cargo 1",
+          "format": {
+            "backgroundColor": {
+              "red": 0.42745098,
+              "green": 0.61960787,
+              "blue": 0.92156863
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.42745098,
+                "green": 0.61960787,
+                "blue": 0.92156863
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 17,
+          "value": "Contato 1",
+          "format": {
+            "backgroundColor": {
+              "red": 0.42745098,
+              "green": 0.61960787,
+              "blue": 0.92156863
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.42745098,
+                "green": 0.61960787,
+                "blue": 0.92156863
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 18,
+          "value": "Decisor 2",
+          "format": {
+            "backgroundColor": {
+              "red": 0.7058824,
+              "green": 0.654902,
+              "blue": 0.8392157
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.7058824,
+                "green": 0.654902,
+                "blue": 0.8392157
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 19,
+          "value": "Cargo 2",
+          "format": {
+            "backgroundColor": {
+              "red": 0.7058824,
+              "green": 0.654902,
+              "blue": 0.8392157
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.7058824,
+                "green": 0.654902,
+                "blue": 0.8392157
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 20,
+          "value": "Contato 2",
+          "format": {
+            "backgroundColor": {
+              "red": 0.7058824,
+              "green": 0.654902,
+              "blue": 0.8392157
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.7058824,
+                "green": 0.654902,
+                "blue": 0.8392157
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 21,
+          "value": "Decisor 3",
+          "format": {
+            "backgroundColor": {
+              "red": 0.91764706,
+              "green": 0.6,
+              "blue": 0.6
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.91764706,
+                "green": 0.6,
+                "blue": 0.6
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 22,
+          "value": "Cargo 3",
+          "format": {
+            "backgroundColor": {
+              "red": 0.91764706,
+              "green": 0.6,
+              "blue": 0.6
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.91764706,
+                "green": 0.6,
+                "blue": 0.6
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 23,
+          "value": "Contato 3",
+          "format": {
+            "backgroundColor": {
+              "red": 0.91764706,
+              "green": 0.6,
+              "blue": 0.6
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 0.09803922,
+                "green": 0.09803922,
+                "blue": 0.09803922
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.09803922,
+                  "green": 0.09803922,
+                  "blue": 0.09803922
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.91764706,
+                "green": 0.6,
+                "blue": 0.6
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 24,
+          "value": "Notas",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 25,
+          "value": "Fontes",
+          "format": {
+            "backgroundColor": {
+              "red": 0.29803923,
+              "green": 0.06666667,
+              "blue": 0.1882353
+            },
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "red": 1,
+                "green": 1,
+                "blue": 1
+              },
+              "fontFamily": "Arial",
+              "bold": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.29803923,
+                "green": 0.06666667,
+                "blue": 0.1882353
+              }
+            }
+          }
+        }
+      ],
+      "bodyColumnFormats": [
+        {
+          "columnIndex": 0,
+          "format": {
+            "backgroundColor": {
+              "red": 0.91764706,
+              "green": 0.81960785,
+              "blue": 0.8627451
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.91764706,
+                "green": 0.81960785,
+                "blue": 0.8627451
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 1,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 2,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 3,
+          "format": {
+            "horizontalAlignment": "LEFT",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 4,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 5,
+          "format": {
+            "horizontalAlignment": "LEFT",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 6,
+          "format": {
+            "horizontalAlignment": "LEFT",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 7,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 8,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 9,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 10,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "blue": 1
+              },
+              "underline": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "blue": 1
+                }
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 11,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "blue": 1
+              },
+              "underline": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "blue": 1
+                }
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 12,
+          "format": {
+            "horizontalAlignment": "CENTER",
+            "verticalAlignment": "MIDDLE",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 13,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 14,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 15,
+          "format": {
+            "backgroundColor": {
+              "red": 0.7882353,
+              "green": 0.85490197,
+              "blue": 0.972549
+            },
+            "horizontalAlignment": "LEFT",
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.7882353,
+                "green": 0.85490197,
+                "blue": 0.972549
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 16,
+          "format": {
+            "backgroundColor": {
+              "red": 0.7882353,
+              "green": 0.85490197,
+              "blue": 0.972549
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.7882353,
+                "green": 0.85490197,
+                "blue": 0.972549
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 17,
+          "format": {
+            "backgroundColor": {
+              "red": 0.7882353,
+              "green": 0.85490197,
+              "blue": 0.972549
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "blue": 1
+              },
+              "underline": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "blue": 1
+                }
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.7882353,
+                "green": 0.85490197,
+                "blue": 0.972549
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 18,
+          "format": {
+            "backgroundColor": {
+              "red": 0.8509804,
+              "green": 0.8235294,
+              "blue": 0.9137255
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.8509804,
+                "green": 0.8235294,
+                "blue": 0.9137255
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 19,
+          "format": {
+            "backgroundColor": {
+              "red": 0.8509804,
+              "green": 0.8235294,
+              "blue": 0.9137255
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.8509804,
+                "green": 0.8235294,
+                "blue": 0.9137255
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 20,
+          "format": {
+            "backgroundColor": {
+              "red": 0.8509804,
+              "green": 0.8235294,
+              "blue": 0.9137255
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.8509804,
+                "green": 0.8235294,
+                "blue": 0.9137255
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 21,
+          "format": {
+            "backgroundColor": {
+              "red": 0.95686275,
+              "green": 0.8,
+              "blue": 0.8
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.95686275,
+                "green": 0.8,
+                "blue": 0.8
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 22,
+          "format": {
+            "backgroundColor": {
+              "red": 0.95686275,
+              "green": 0.8,
+              "blue": 0.8
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.95686275,
+                "green": 0.8,
+                "blue": 0.8
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 23,
+          "format": {
+            "backgroundColor": {
+              "red": 0.95686275,
+              "green": 0.8,
+              "blue": 0.8
+            },
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            },
+            "backgroundColorStyle": {
+              "rgbColor": {
+                "red": 0.95686275,
+                "green": 0.8,
+                "blue": 0.8
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 24,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {},
+              "fontFamily": "Arial",
+              "foregroundColorStyle": {
+                "themeColor": "TEXT"
+              }
+            }
+          }
+        },
+        {
+          "columnIndex": 25,
+          "format": {
+            "wrapStrategy": "CLIP",
+            "textFormat": {
+              "foregroundColor": {
+                "blue": 1
+              },
+              "underline": true,
+              "foregroundColorStyle": {
+                "rgbColor": {
+                  "blue": 1
+                }
+              }
+            }
+          }
+        }
+      ],
+      "checkboxColumn": {
+        "columnIndex": 0,
+        "startRowIndex": 1,
+        "endRowIndex": 100,
+        "defaultValue": false,
+        "strict": true
+      },
+      "dataValidations": [
+        {
+          "columnIndex": 12,
+          "startRowIndex": 1,
+          "endRowIndex": 100,
+          "rule": {
+            "condition": {
+              "type": "ONE_OF_LIST",
+              "values": [
+                {
+                  "userEnteredValue": "Qualificado",
+                  "dropdownStyle": {
+                    "backgroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.83137256,
+                        "green": 0.92941177,
+                        "blue": 0.7372549
+                      }
+                    },
+                    "foregroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.06666667,
+                        "green": 0.4509804,
+                        "blue": 0.29411766
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": "Não qualificado",
+                  "dropdownStyle": {
+                    "backgroundColorStyle": {
+                      "rgbColor": {
+                        "red": 1,
+                        "green": 0.8117647,
+                        "blue": 0.7882353
+                      }
+                    },
+                    "foregroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.69411767,
+                        "green": 0.007843138,
+                        "blue": 0.007843138
+                      }
+                    }
+                  }
+                },
+                {
+                  "userEnteredValue": "Em revisão",
+                  "dropdownStyle": {
+                    "backgroundColorStyle": {
+                      "rgbColor": {
+                        "red": 1,
+                        "green": 0.8980392,
+                        "blue": 0.627451
+                      }
+                    },
+                    "foregroundColorStyle": {
+                      "rgbColor": {
+                        "red": 0.2784314,
+                        "green": 0.21960784,
+                        "blue": 0.12941177
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "strict": true,
+            "showCustomUi": true,
+            "customUiMode": "ARROW"
+          }
+        }
+      ],
+      "conditionalFormats": [
+        {
+          "range": {
+            "startRowIndex": 1,
+            "endRowIndex": 100,
+            "startColumnIndex": 12,
+            "endColumnIndex": 13
+          },
+          "booleanRule": {
+            "condition": {
+              "type": "TEXT_EQ",
+              "values": [
+                {
+                  "userEnteredValue": "Qualificado"
+                }
+              ]
+            },
+            "format": {
+              "backgroundColor": {
+                "red": 0.8509804,
+                "green": 0.91764706,
+                "blue": 0.827451
+              },
+              "backgroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.8509804,
+                  "green": 0.91764706,
+                  "blue": 0.827451
+                }
+              }
+            }
+          }
+        },
+        {
+          "range": {
+            "startRowIndex": 1,
+            "endRowIndex": 100,
+            "startColumnIndex": 12,
+            "endColumnIndex": 13
+          },
+          "booleanRule": {
+            "condition": {
+              "type": "TEXT_EQ",
+              "values": [
+                {
+                  "userEnteredValue": "Não qualificado"
+                }
+              ]
+            },
+            "format": {
+              "backgroundColor": {
+                "red": 0.95686275,
+                "green": 0.8,
+                "blue": 0.8
+              },
+              "backgroundColorStyle": {
+                "rgbColor": {
+                  "red": 0.95686275,
+                  "green": 0.8,
+                  "blue": 0.8
+                }
+              }
+            }
+          }
+        },
+        {
+          "range": {
+            "startRowIndex": 1,
+            "endRowIndex": 100,
+            "startColumnIndex": 12,
+            "endColumnIndex": 13
+          },
+          "booleanRule": {
+            "condition": {
+              "type": "TEXT_EQ",
+              "values": [
+                {
+                  "userEnteredValue": "Em revisão"
+                }
+              ]
+            },
+            "format": {
+              "backgroundColor": {
+                "red": 1,
+                "green": 0.9490196,
+                "blue": 0.8
+              },
+              "backgroundColorStyle": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 0.9490196,
+                  "blue": 0.8
+                }
+              }
+            }
+          }
+        }
+      ],
+      "basicFilter": {
+        "startRowIndex": 0,
+        "endRowIndex": 100,
+        "startColumnIndex": 0,
+        "endColumnIndex": 26
+      }
+    },
+    {
+      "title": "Evidências e dados internos",
+      "hidden": true,
+      "gridProperties": {
+        "rowCount": 100,
+        "columnCount": 1,
+        "frozenRowCount": 1
+      },
+      "headerRowHeight": 21,
+      "bodyRowHeight": 21,
+      "columnWidths": [
+        {
+          "columnIndex": 0,
+          "pixelSize": 100
+        }
+      ],
+      "headers": [],
+      "bodyColumnFormats": [],
+      "checkboxColumn": null,
+      "dataValidations": [],
+      "conditionalFormats": [],
+      "basicFilter": null
+    }
+  ]
+}
