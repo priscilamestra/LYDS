@@ -150,27 +150,18 @@ def load_config(path: Path, *, allow_missing: bool = True) -> tuple[dict[str, An
         raise ValueError(
             f"Schema incompatível: esperado {SCHEMA_NAME} v{SCHEMA_VERSION}"
         )
-    cfg = empty_config()
-    cfg["storage_scope"] = raw.get("storage_scope", STORAGE_SCOPE)
-    drive = raw.get("drive") or {}
-    if isinstance(drive, dict):
-        cfg["drive"]["root_folder_id"] = drive.get("root_folder_id")
-        cfg["drive"]["root_folder_name"] = drive.get("root_folder_name") or "Leads"
-        cfg["drive"]["templates_folder_id"] = drive.get("templates_folder_id")
-        cfg["drive"]["central_root_folder_id"] = drive.get("central_root_folder_id")
-        years = drive.get("years") or {}
-        if isinstance(years, dict):
-            cfg["drive"]["years"] = copy.deepcopy(years)
-    tpl = raw.get("templates") or {}
-    if isinstance(tpl, dict):
-        cfg["templates"]["central_spreadsheet_id"] = tpl.get("central_spreadsheet_id")
-        cfg["templates"]["lista_individual_spreadsheet_id"] = tpl.get("lista_individual_spreadsheet_id")
-    lists = raw.get("lists")
-    if isinstance(lists, list):
-        cfg["lists"] = copy.deepcopy(lists)
-    conv = raw.get("conventions")
-    if isinstance(conv, dict):
-        cfg["conventions"].update(conv)
+    cfg = copy.deepcopy(raw)
+    defaults = empty_config()
+    for key, value in defaults.items():
+        if key not in cfg:
+            cfg[key] = copy.deepcopy(value)
+    for key in ("drive", "templates", "conventions"):
+        if not isinstance(cfg[key], dict):
+            raise ValueError(f"Configuração privada inválida: {key} deve ser objeto")
+        for field, value in defaults[key].items():
+            cfg[key].setdefault(field, copy.deepcopy(value))
+    if not isinstance(cfg["lists"], list):
+        raise ValueError("Configuração privada inválida: lists deve ser lista")
     return cfg, True
 
 
@@ -222,6 +213,8 @@ def resolve_scope(
         "template_lista_individual_spreadsheet_id": tpl.get("lista_individual_spreadsheet_id"),
     }
 
+    if month is not None and year is None:
+        raise ValueError("Informe --year junto com --month")
     if year is not None:
         yr = validate_year(year)
         year_entry = (drive.get("years") or {}).get(yr) or {}
@@ -237,16 +230,20 @@ def resolve_scope(
             m = validate_month(month)
             months_map = year_entry.get("months") or {}
             month_entry = months_map.get(m) or {}
+            if month_entry.get("folder_id") and month_entry.get("folder_id") == year_entry.get("folder_id"):
+                raise ValueError("A pasta mensal não pode ser a própria pasta anual")
             resolved["month"] = m
             resolved["month_folder_id"] = month_entry.get("folder_id")
-            resolved["target_list_folder_id"] = month_entry.get("folder_id") or year_entry.get("folder_id")
+            resolved["target_list_folder_id"] = month_entry.get("folder_id")
+            if not month_entry.get("folder_id"):
+                needs.append(f"drive.years.{yr}.months.{m}.folder_id")
             resolved["existing_lists_in_month"] = [
                 item
                 for item in cfg.get("lists", [])
                 if str(item.get("year")) == yr and item.get("month") == m
             ]
         else:
-            resolved["target_list_folder_id"] = year_entry.get("folder_id")
+            resolved["target_list_folder_id"] = None
 
     return resolved, needs
 
@@ -336,27 +333,28 @@ def build_plan(
                     "detail": f"Reutilizar '{resolved['central_title']}' para o ano {yr} sem recriar.",
                 }
             )
-            list_step: dict[str, Any] = {
+        if yr and mo:
+            steps.append({
                 "step": 4,
+                "action": "verify",
+                "resource": "month_folder",
+                "id": resolved["month_folder_id"],
+                "parent": resolved["year_folder_id"],
+                "detail": "Confirme acesso, tipo pasta, nome, ausência da lixeira e parent anual exato; bloqueie se houver divergência ou ambiguidade.",
+            })
+            list_step: dict[str, Any] = {
+                "step": 5,
                 "action": "copy",
                 "resource": "new_individual_list",
                 "source_template_id": resolved["template_lista_individual_spreadsheet_id"],
                 "destination_folder_id": resolved.get("target_list_folder_id"),
                 "detail": (
                     "Para cada nova lista individual, copiar nativamente o Template Lista Individual "
-                    "(Drive files.copy) na pasta destino e registrar via `lyds-workspace register-list`."
+                    "(Drive files.copy) na pasta mensal somente após verificar acesso e parent. Confira o parent da cópia, preencha, registre localmente e na aba mensal da Central anual, com readback; Status é manual. Se o registro falhar, reconcilie antes de repetir."
                 ),
             }
-            if mo:
-                month_folder_id = resolved.get("month_folder_id")
-                list_step["month"] = mo
-                list_step["month_folder_id"] = month_folder_id
-                if month_folder_id is None:
-                    list_step["detail"] += (
-                        f" Se a conta usar subpastas mensais, reutilize/crie a subpasta '{mo}' "
-                        f"em {resolved['year_folder_id']} e registre com "
-                        f"`lyds-workspace set --year {yr} --month {mo} --month-folder-id <id>`."
-                    )
+            list_step["month"] = mo
+            list_step["month_folder_id"] = resolved["month_folder_id"]
             steps.append(list_step)
         return (
             {
@@ -535,31 +533,32 @@ def build_plan(
                 }
             )
             n += 1
-        if mo and not resolved.get("month_folder_id"):
+        if not resolved.get("year_folder_id") or not resolved.get("central_spreadsheet_id"):
+            year_flags = []
+            if not resolved.get("year_folder_id"):
+                year_flags.append("--year-folder-id <year_folder_id>")
+            if not resolved.get("central_spreadsheet_id"):
+                year_flags.append("--central-id <annual_central_id>")
             steps.append(
                 {
                     "step": n,
-                    "action": "create",
-                    "resource": "month_folder",
-                    "name": mo,
-                    "parent": resolved.get("year_folder_id") or "<year_folder_id>",
-                    "optional": True,
-                    "detail": f"Opcionalmente criar subpasta mensal '{mo}' em '{yr}/' conforme organização da conta.",
+                    "action": "persist",
+                    "command": f"lyds-workspace set --config {config_path} --year {yr} " + " ".join(year_flags),
+                    "detail": f"Persistir os IDs anuais ainda não registrados de {yr} na configuração privada.",
                 }
             )
             n += 1
-        steps.append(
-            {
-                "step": n,
-                "action": "persist",
-                "command": (
-                    f"lyds-workspace set --config {config_path} --year {yr} "
-                    "--year-folder-id <year_folder_id> --central-id <annual_central_id> "
-                    f"--central-title \"Central de Leads - {yr}\""
-                ),
-                "detail": f"Persistir pasta e Central anual de {yr} na configuração privada.",
-            }
-        )
+        if mo and not resolved.get("month_folder_id"):
+            steps.append({
+                "step": n, "action": "locate_or_create", "resource": "month_folder",
+                "name": mo, "parent": resolved.get("year_folder_id") or "<year_folder_id>",
+                "detail": "Após registrar o ano e a Central, busque pastas filhas diretas com nome exato, fora da lixeira. Reutilize resultado único; crie somente após busca bem-sucedida vazia e com permissão. Em ambiguidade, erro ou criação incerta, bloqueie e reconcilie antes de repetir.",
+            })
+            steps.append({
+                "step": n + 1, "action": "persist_and_replan", "resource": "month_folder",
+                "command": f"lyds-workspace set --config {config_path} --year {yr} --month {mo} --month-folder-id <id>",
+                "detail": "Confirme o parent anual, registre o ID, releia a configuração e execute o plano novamente antes de copiar qualquer lista.",
+            })
 
     return (
         {
@@ -829,6 +828,8 @@ def main(argv: list[str] | None = None) -> int:
                     mentry = yentry.setdefault("months", {}).setdefault(mo, {"folder_id": None})
                     if args.month_folder_id is not None:
                         mentry["folder_id"] = validate_drive_id(args.month_folder_id, "month_folder_id")
+                        if mentry["folder_id"] == yentry.get("folder_id"):
+                            raise ValueError("A pasta mensal não pode ser a própria pasta anual")
 
             saved = save_config(cfg_path, cfg)
             resolved, needs = resolve_scope(cfg, year=args.year, month=args.month)
@@ -886,9 +887,24 @@ def main(argv: list[str] | None = None) -> int:
                 "folder_id": folder_id,
             }
             if existing_idx is not None:
+                previous = lists[existing_idx]
+                if str(previous.get("year")) != yr or previous.get("month") != mo:
+                    raise ValueError("Não altere ano ou mês de um cadastro existente automaticamente")
+                if folder_id is not None and folder_id != previous.get("folder_id"):
+                    raise ValueError("Não altere a pasta de um cadastro existente automaticamente")
+                record = {**previous, **record, "folder_id": previous.get("folder_id"),
+                          "central_id": central_code if central_code is not None else previous.get("central_id")}
                 lists[existing_idx] = record
                 action = "updated"
             else:
+                yentry = (cfg.get("drive", {}).get("years") or {}).get(yr) or {}
+                mentry = (yentry.get("months") or {}).get(mo) or {}
+                if not yentry.get("folder_id") or not yentry.get("central_spreadsheet_id"):
+                    raise ValueError("Cadastre a pasta e a Central anual antes de registrar uma nova lista")
+                if not mentry.get("folder_id") or folder_id != mentry.get("folder_id"):
+                    raise ValueError("A pasta da nova lista deve ser a pasta mensal registrada")
+                if folder_id == yentry.get("folder_id"):
+                    raise ValueError("A pasta mensal não pode ser a própria pasta anual")
                 lists.append(record)
                 action = "registered"
             saved = save_config(cfg_path, cfg)

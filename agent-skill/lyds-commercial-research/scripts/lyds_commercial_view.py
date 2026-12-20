@@ -728,6 +728,7 @@ def main():
         if config.get('mode') in ('pre-qualificacao','enriquecimento') and not a.xlsx and config.get('input_scope')!='research_is_list': raise ValueError('Lista existente exige XLSX ou declaração explícita research_is_list')
         workspace_target=None
         if a.workspace_config:
+            if not a.year or not a.month: raise ValueError('--workspace-config exige --year e --month para resolver o destino mensal')
             ws_path=lyds_workspace_config.resolve_config_path(a.workspace_config)
             ws_cfg,_=lyds_workspace_config.load_config(ws_path,allow_missing=False)
             resolved,needs=lyds_workspace_config.resolve_scope(ws_cfg,year=a.year,month=a.month)

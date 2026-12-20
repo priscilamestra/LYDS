@@ -133,7 +133,7 @@ Leads/
   Central de Leads/
     2026/
       Central de Leads - 2026
-      <Month>/ (e.g., existing December individual lists)
+      <Month>/ (new individual lists)
     2027/
       Central de Leads - 2027
       Janeiro/
@@ -205,6 +205,8 @@ LYDS is distributed primarily as a portable Agent Skill. Installation as a local
 4. If Google Sheets is unavailable, select XLSX output (`--format xlsx`), which uses the bundled sanitized `templates/lista-individual.xlsx`.
 
 The Workspace commands generate plans and API payloads; an authorized host integration must execute the Drive and Sheets operations. The planner uses the registered IDs and the access status supplied by the host; it does not independently verify access or prevent duplicates created outside that workflow.
+
+For each new list, locate or create the exact monthly folder under the annual folder, verify its parent and register its ID before copying the template. An inaccessible or ambiguous destination blocks the operation; existing lists remain in their current folders. After the local registration, the agent must also register and verify the list in the correct monthly tab of the annual Central. Overall status remains manual. See [INSTALL.md](INSTALL.md).
 
 ### Configuration
 
